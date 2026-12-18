@@ -1,4 +1,4 @@
-# AutomateRepoDeletion
+# Automate Repo Deletion
 
 A CLI tool to automate GitHub repository deletion.
 
